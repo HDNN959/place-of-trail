@@ -58,17 +58,33 @@ int main(){
     //         }
 
 
-    cout << "=====SOAL 4=====" << endl;
-    int n;
+    // cout << "=====SOAL 4=====" << endl;
+    // int n;
+    // do{
+    //     cout << "Masukan bilangan n: ";
+    //     cin >> n;
+    //     if (n < 1){
+    //         cout << "Tidak valid, ulangi!" << endl;
+    //     }
+    // } while(n < 1);
+    // for (int i = 1; i <= 10; i++){
+    //     cout << n << " x " << i << " = " << n*i << endl;
+    // }
+
+
+    cout << "=====SOAL 5=====" << endl;
+    int x;
+    cout << "Masukan bilangan: ";
+    cin >> x;
+    int banyak = 0;
+    int jumlah = 0;
     do{
-        cout << "Masukan bilangan n: ";
-        cin >> n;
-        if (n < 1){
-            cout << "Tidak valid, ulangi!" << endl;
-        }
-    } while(n < 1);
-    for (int i = 1; i <= 10; i++){
-        cout << n << " x " << i << " = " << n*i << endl;
-    }
+        int digit = x % 10;
+        banyak++;
+        jumlah+= digit;
+        x = x/10;
+    } while (x != 0);
+    cout << "Banyak digit: " << banyak <<  endl;
+    cout << "Jumlah digit: " << jumlah << endl;
     return 0;
 }
