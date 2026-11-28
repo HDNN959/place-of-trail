@@ -46,15 +46,19 @@ int main(){
     int jumlah_menu = 0;
     int total_harga = 0;
     do {
-        cout << "Nama barang: ";
-        cin >> m.nama;
-        cout << "Harga barang (0 = selesai): ";
-        cin >> m.harga;
-        jumlah_menu++;
-        total_harga+= m.harga;
-    } while (m.harga != 0);{
-        cout << "Jumlah menu: " << jumlah_menu << endl;
-        cout << "Total harga: " << total_harga << endl;
-    }
+            cout << "Nama barang: ";
+            cin >> m.nama;
+            cout << "Harga barang (0 = selesai): ";
+            cin >> m.harga;
+            jumlah_menu++;
+            total_harga+= m.harga;
+        } while (m.harga != 0);{
+                cout << "Jumlah menu: " << jumlah_menu - 1 << endl;
+                cout << "Total harga: " << total_harga << endl;
+            }
+
+
+    cout << "=====SOAL 4=====" << endl;
+
     return 0;
 }
