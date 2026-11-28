@@ -41,24 +41,34 @@ int main(){
     // cout << "LIFTOFF!";
 
 
-    cout << "=====SOAL 3=====" << endl;
-    Menu m;
-    int jumlah_menu = 0;
-    int total_harga = 0;
-    do {
-            cout << "Nama barang: ";
-            cin >> m.nama;
-            cout << "Harga barang (0 = selesai): ";
-            cin >> m.harga;
-            jumlah_menu++;
-            total_harga+= m.harga;
-        } while (m.harga != 0);{
-                cout << "Jumlah menu: " << jumlah_menu - 1 << endl;
-                cout << "Total harga: " << total_harga << endl;
-            }
+    // cout << "=====SOAL 3=====" << endl;
+    // Menu m;
+    // int jumlah_menu = 0;
+    // int total_harga = 0;
+    // do {
+    //         cout << "Nama barang: ";
+    //         cin >> m.nama;
+    //         cout << "Harga barang (0 = selesai): ";
+    //         cin >> m.harga;
+    //         jumlah_menu++;
+    //         total_harga+= m.harga;
+    //     } while (m.harga != 0);{
+    //             cout << "Jumlah menu: " << jumlah_menu - 1 << endl;
+    //             cout << "Total harga: " << total_harga << endl;
+    //         }
 
 
     cout << "=====SOAL 4=====" << endl;
-
+    int n;
+    do{
+        cout << "Masukan bilangan n: ";
+        cin >> n;
+        if (n < 1){
+            cout << "Tidak valid, ulangi!" << endl;
+        }
+    } while(n < 1);
+    for (int i = 1; i <= 10; i++){
+        cout << n << " x " << i << " = " << n*i << endl;
+    }
     return 0;
 }
