@@ -14,7 +14,7 @@ int main(){
     cin >> jumlah_porsi;
     cout << "Kode menu (1-3): ";
     cin >> kode;
-    
+
     switch (kode){
     case 1:
         kode_menu = "Nasi Goreng";
@@ -32,9 +32,9 @@ int main(){
     }
 
     cout << "-----------------------" << endl;
-    cout << "Pelanggan: " << nama << endl;
-    cout << "Menu: " << kode_menu << endl;
-    cout << "Total: " << total << endl;
-    cout << "Diskon: " << diskon << endl;
-    cout << "Total bayar: " << endl;
+    cout << "Pelanggan   : " << nama << endl;
+    cout << "Menu        : " << kode_menu << endl;
+    cout << "Total       : " << total << endl;
+    cout << "Diskon      : " << diskon << endl;
+    cout << "Total bayar : " << endl;
 }
