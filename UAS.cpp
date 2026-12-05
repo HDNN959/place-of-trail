@@ -33,7 +33,7 @@ int main(){
     
     default:
         cout << "Kode menu tidak valid";
-        break;
+        return 0;
     }
 
     total = jumlah_porsi * harga;
@@ -44,6 +44,7 @@ int main(){
         total_bayar = total;
         diskon = 0;
     }
+
     cout << "-----------------------" << endl;
     cout << "Pelanggan   : " << nama << endl;
     cout << "Menu        : " << kode_menu << endl;
