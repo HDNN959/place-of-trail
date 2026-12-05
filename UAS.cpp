@@ -8,6 +8,8 @@ int main(){
     string kode_menu;
     int total;
     int diskon;
+    int harga;
+    int total_bayar;
     cout << "Nama pelanggan: ";
     cin >> nama;
     cout << "Jumlah porsi: ";
@@ -18,12 +20,15 @@ int main(){
     switch (kode){
     case 1:
         kode_menu = "Nasi Goreng";
+        harga = 15000;
         break;
     case 2:
         kode_menu = "Mie ayam";
+        harga = 12000;
         break;
     case 3:
         kode_menu = "Soto";
+        harga = 10000;
         break;
     
     default:
@@ -31,10 +36,18 @@ int main(){
         break;
     }
 
+    total = jumlah_porsi * harga;
+    if (jumlah_porsi >= 5){
+        diskon = total * 0.10;
+        total_bayar = total - diskon;
+    } else {
+        total_bayar = total;
+        diskon = 0;
+    }
     cout << "-----------------------" << endl;
     cout << "Pelanggan   : " << nama << endl;
     cout << "Menu        : " << kode_menu << endl;
     cout << "Total       : " << total << endl;
     cout << "Diskon      : " << diskon << endl;
-    cout << "Total bayar : " << endl;
+    cout << "Total bayar : " << total_bayar << endl;
 }
