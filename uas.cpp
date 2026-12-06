@@ -53,24 +53,41 @@ int main(){
     // cout << "Total bayar : " << total_bayar << endl;
     int kode_jenis;
     string jenis;
+    int tarif;
     int lama_parkir;
     int biaya;
     while (true){
         cout << "Kode jenis (0 untuk selesai): ";
         cin >> kode_jenis;
         if (kode_jenis == 0){
-            break;
+            cout << "Kode tidak valid, ulangi." << endl;
+            return 0;
         }
         switch (kode_jenis){
             case 1:
             jenis = "Motor";
+            tarif = 2000;
             break;
+            
             case 2:
             jenis = "Mobil";
+            tarif = 5000;
             break;
+            
             case 3:
             jenis = "Truk";
+            tarif = 10000;
             break;
+
+            default:
+            cout << "Kode tidak valid, ulangi.";
+            return 0;
+        }
+
+        cout << "Lama parkir (jam): ";
+        cin >> lama_parkir;
+        if (lama_parkir < 1){
+            cout << "Lama parkir tidak valid, ulangi." << endl;
         }
     }
     return 0;
