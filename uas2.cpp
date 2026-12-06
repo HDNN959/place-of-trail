@@ -2,14 +2,23 @@
 using namespace std;
 
 int main(){
-    int n = 5;
-    int nilai[5];
-    for (int i = 0; i < n; i++) {
-    cout << "Nilai ke-" << i + 1 << ": ";
-    cin >> nilai[i];
+    // int n = 5;
+    // int nilai[5];
+    // for (int i = 0; i < n; i++) {
+    // cout << "Nilai ke-" << i + 1 << ": ";
+    // cin >> nilai[i];
+    // }
+    // for (int i = 0; i < n; i++){
+    //     cout << nilai[i] << " ";
+    // }
+
+    int d[6] = {6, 2, 9, 4, 7, 5};
+    int cacah = 0;
+    for (int i = 0; i < 6; i++){
+        if (d[i] > 5){
+            cacah++;
+        }
     }
-    for (int i = 0; i < n; i++){
-        cout << nilai[i] << " ";
-    }
+    cout << cacah;
     return 0;
 }
