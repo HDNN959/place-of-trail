@@ -51,6 +51,27 @@ int main(){
     // cout << "Total       : " << total << endl;
     // cout << "Diskon      : " << diskon << endl;
     // cout << "Total bayar : " << total_bayar << endl;
-    
+    int kode_jenis;
+    string jenis;
+    int lama_parkir;
+    int biaya;
+    while (true){
+        cout << "Kode jenis (0 untuk selesai): ";
+        cin >> kode_jenis;
+        if (kode_jenis == 0){
+            break;
+        }
+        switch (kode_jenis){
+            case 1:
+            jenis = "Motor";
+            break;
+            case 2:
+            jenis = "Mobil";
+            break;
+            case 3:
+            jenis = "Truk";
+            break;
+        }
+    }
     return 0;
 }
