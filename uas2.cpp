@@ -12,13 +12,21 @@ int main(){
     //     cout << nilai[i] << " ";
     // }
 
-    int d[6] = {6, 2, 9, 4, 7, 5};
-    int cacah = 0;
-    for (int i = 0; i < 6; i++){
-        if (d[i] > 5){
-            cacah++;
-        }
+    // int d[6] = {6, 2, 9, 4, 7, 5};
+    // int cacah = 0;
+    // for (int i = 0; i < 6; i++){
+    //     if (d[i] > 5){
+    //         cacah++;
+    //     }
+    // }
+    // cout << cacah;
+
+    int a[4] = {1,2,3,4};
+    for (int i = 1; i < 4; i++){
+        a[i] = a[i] + a[i - 1];
     }
-    cout << cacah;
+    for (int i = 0; i < 4; i++){
+        cout << a[i] << " ";
+    }
     return 0;
 }
