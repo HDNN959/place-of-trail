@@ -56,6 +56,8 @@ int main(){
     int tarif;
     int lama_parkir;
     int biaya;
+    int diskon;
+    int banyak_kendaraan = 0;
     while (true){
         cout << "Kode jenis (0 untuk selesai): ";
         cin >> kode_jenis;
@@ -67,16 +69,19 @@ int main(){
             case 1:
             jenis = "Motor";
             tarif = 2000;
+            banyak_kendaraan++;
             break;
             
             case 2:
             jenis = "Mobil";
             tarif = 5000;
+            banyak_kendaraan++;
             break;
             
             case 3:
             jenis = "Truk";
             tarif = 10000;
+            banyak_kendaraan++;
             break;
 
             default:
@@ -89,6 +94,16 @@ int main(){
         if (lama_parkir < 1){
             cout << "Lama parkir tidak valid, ulangi." << endl;
         }
+        biaya = lama_parkir * tarif;
+        if (lama_parkir > 8){
+            diskon = biaya * 0.20;
+        }
+    }
+    if (banyak_kendaraan == 0){
+        cout << "Tidak ada data";
+    } else {
+        cout << "Banyak kendaraan : " << banyak_kendaraan << endl;
+        
     }
     return 0;
 }
