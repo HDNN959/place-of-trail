@@ -45,6 +45,5 @@ int main(){
         tanggal++;
     }
     cout << tanggal << endl;
-
     return 0;
 }
