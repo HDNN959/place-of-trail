@@ -58,9 +58,14 @@ int main(){
     int biaya;
     int diskon;
     int banyak_kendaraan = 0;
-    cout << "Kode jenis (0 untuk selesai): ";
-    cin >> kode_jenis;
+    int pendapatan = 0;
+    int tertinggi = 0;
     while (true){
+        cout << "Kode jenis (0 untuk selesai): ";
+        cin >> kode_jenis;
+        if (kode_jenis == 0){
+            break;
+        }
         switch (kode_jenis){
         case 1:
             jenis = "Motor";
@@ -76,13 +81,31 @@ int main(){
             jenis = "Truk";
             tarif = 10000;
             banyak_kendaraan++;
-        default:
             break;
+        default:
+            cout << "Kode tidak valid, ulangi." << endl;
+            continue;
         }
+
+        cout << "Lama parkir (jam): ";
+        cin >> lama_parkir;
+        biaya = tarif * lama_parkir;
+
+        
+        if (lama_parkir > 8){
+            diskon = biaya * 0.20;
+            biaya = biaya - diskon;
+        }
+        if (biaya > tertinggi){
+            tertinggi = biaya;
+        }
+
+        cout << "Biaya: " << biaya << endl;
+        pendapatan += biaya;
     }
-    cout << "Lama parkir (jam): ";
-    cin >> lama_parkir;
-    if
-    
+
+    cout << "Banyak kendaraan : " << banyak_kendaraan << endl;
+    cout << "Total pendapatan : " << pendapatan << endl;
+    cout << "Biaya tertinggi  : " << tertinggi << endl;
     return 0;
 }
