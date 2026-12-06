@@ -2,8 +2,13 @@
 using namespace std;
 
 int main(){
-    int a[5] = {1,2,3,4,5};
-    int b[] = {6,7,8,9,10};
-    cout << b[0] << b[2] << b[4];
+    int n = 5;
+    int nilai[5];
+    for (int i = 0; i < n; i++) {
+    cout << "Nilai ke-" << i + 1 << ": ";
+    cin >> nilai[i];
+}
+cout << nilai[0] << nilai[1] << nilai[2] << nilai[3] << nilai[4] << endl;
+
     return 0;
 }
