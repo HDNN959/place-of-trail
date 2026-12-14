@@ -5,12 +5,12 @@ int main(){
     int banyak_data;
     int total = 0;
     double rata_rata;
-    int nilai[banyak_data];
     
     cout << "Banyak data (1-50): ";
     cin >> banyak_data;
+    int nilai[banyak_data];
     
-    if (banyak_data > 50){
+    if (banyak_data < 1 || banyak_data > 50){
         cout << "Banyak data tidak valid.";
         return 0;
     }
@@ -35,6 +35,7 @@ int main(){
     rata_rata = total / banyak_data;
 
     cout << "Rata-rata: " << rata_rata << endl;
-    cout << "Tertinggi: ";
+    cout << "Tertinggi: " << tertinggi << endl;
+    cout << "Terendah : " << terendah << endl;
     return 0;
 }
