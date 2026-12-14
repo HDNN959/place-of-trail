@@ -4,8 +4,8 @@ using namespace std;
 int main(){
     int banyak_data;
     int total = 0;
-    double rata_rata;
     int nilai[50];
+    double rata_rata;
     
     cout << "Banyak data (1-50): ";
     cin >> banyak_data;
@@ -32,7 +32,7 @@ int main(){
         }
     }
 
-    rata_rata = total / banyak_data;
+    rata_rata = (double) total / banyak_data;
 
     cout << "Rata-rata: " << rata_rata << endl;
     cout << "Tertinggi: " << tertinggi << endl;
