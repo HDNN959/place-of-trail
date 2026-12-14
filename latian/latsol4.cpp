@@ -3,23 +3,38 @@ using namespace std;
 
 int main(){
     int banyak_data;
-    int total;
+    int total = 0;
     double rata_rata;
+    int nilai[banyak_data];
+    
     cout << "Banyak data (1-50): ";
     cin >> banyak_data;
-    int nilai[banyak_data];
-
+    
     if (banyak_data > 50){
         cout << "Banyak data tidak valid.";
         return 0;
     }
-
+    
     for (int i = 0; i < banyak_data; i++){
         cout << "Nilai ke-" << i + 1 << ": ";
         cin >> nilai[i];
         total += nilai[i];
     }
-    rata_rata = banyak_data / total;
+    
+    int tertinggi = nilai[0];
+    int terendah = nilai[0];
+    for (int j = 1; j < banyak_data; j++){
+        if (nilai[j] > tertinggi){
+            tertinggi = nilai[j];
+        }
+        if (nilai[j] < terendah){
+            terendah = nilai[j];
+        }
+    }
 
+    rata_rata = total / banyak_data;
+
+    cout << "Rata-rata: " << rata_rata << endl;
+    cout << "Tertinggi: ";
     return 0;
 }
