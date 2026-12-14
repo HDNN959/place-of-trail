@@ -34,8 +34,14 @@ int main(){
 
     rata_rata = (double) total / banyak_data;
 
+    
     cout << "Rata-rata: " << rata_rata << endl;
     cout << "Tertinggi: " << tertinggi << endl;
     cout << "Terendah : " << terendah << endl;
+    for (int i = 0; i < banyak_data; i++){
+        if (nilai[i] > rata_rata){
+            cout << "Data ke-" << i + 1 << ": " << nilai[i] << endl;
+        }
+    }
     return 0;
 }
