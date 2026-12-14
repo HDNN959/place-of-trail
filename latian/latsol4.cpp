@@ -5,10 +5,10 @@ int main(){
     int banyak_data;
     int total = 0;
     double rata_rata;
+    int nilai[50];
     
     cout << "Banyak data (1-50): ";
     cin >> banyak_data;
-    int nilai[banyak_data];
     
     if (banyak_data < 1 || banyak_data > 50){
         cout << "Banyak data tidak valid.";
