@@ -22,6 +22,21 @@ int main(){
     }
     cout << endl;
 
+    cout << "Masukan nilai array 2x2" << endl;
+    int angka[2][2];
+    for (int i = 0; i < 2; i++){
+        for (int j = 0; j < 2; j++){
+            cout << "angka[" << i << "][" << j << "] = ";
+            cin >> angka[i][j];
+        }
+    }
+    cout << "Hasil data: " << endl;
+    for (int i = 0; i < 2; i++){
+        for (int j = 0; j < 2; j++){
+            cout << angka[i][j] << " ";
+        }
+        cout << endl;
+    }
 
 
     return 0;
