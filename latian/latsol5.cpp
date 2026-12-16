@@ -11,16 +11,19 @@ int main(){
 
     // cout << x[0][2] << " * " << x[1][1] << " = " << x[0][2] * x[1][1] << endl;
     // cout << y[0][0] << " + " << y[0][1] << " = " << y[0][0] + y[0][1] << endl;
-    int nilai[3][4] = {{10, 20, 30, 40},
-                       {50, 60, 70, 80},
-                       {90, 100, 110, 120}};
-    for (int i = 0; i < 3; i++){
-        for (int j = 0; j < 4; j++){
-            cout << nilai[i][j] << " ";
-        }
-        cout << endl;
-    }
-    cout << endl;
+
+
+    // int nilai[3][4] = {{10, 20, 30, 40},
+    //                    {50, 60, 70, 80},
+    //                    {90, 100, 110, 120}};
+    // for (int i = 0; i < 3; i++){
+    //     for (int j = 0; j < 4; j++){
+    //         cout << nilai[i][j] << " ";
+    //     }
+    //     cout << endl;
+    // }
+    // cout << endl;
+
 
     cout << "Masukan nilai array 2x2" << endl;
     int angka[2][2];
@@ -30,14 +33,22 @@ int main(){
             cin >> angka[i][j];
         }
     }
-    cout << "Hasil data: " << endl;
+    cout << endl <<"Hasil data: " << endl;
     for (int i = 0; i < 2; i++){
         for (int j = 0; j < 2; j++){
             cout << angka[i][j] << " ";
         }
         cout << endl;
     }
+    cout << endl;
 
+    for (int i = 0; i < 2; i++){
+        int total = 0;
+        for (int j = 0; j < 2; j++){
+            total += angka[i][j];
+        }
+        cout << "Baris " << i << ": " << total << endl;
+    }
 
     return 0;
 }
