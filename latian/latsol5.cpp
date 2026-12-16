@@ -41,14 +41,21 @@ int main(){
         cout << endl;
     }
     cout << endl;
-
+    //TOTAL BARIS
     for (int i = 0; i < 2; i++){
         int total = 0;
         for (int j = 0; j < 2; j++){
             total += angka[i][j];
         }
-        cout << "Baris " << i << ": " << total << endl;
+        cout << "Baris " << i + 1 << ": " << total << endl;
     }
-
+    //TOTAL KOLOM
+    for (int j = 0; j < 2; j++){
+        int total = 0;
+        for (int i = 0; i < 2; i++){
+            total += angka[i][j];
+        }
+        cout << "Kolom " << j + 1 << ": " << total << endl;
+    }
     return 0;
 }
